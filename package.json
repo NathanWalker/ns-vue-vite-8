@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "private": true,
   "dependencies": {
-    "@nativescript/core": "9.1.0-alpha.9",
+    "@nativescript/core": "9.1.0-alpha.10",
     "@valor/nativescript-websockets": "^2.0.2",
     "nativescript-vue": "^3.0.0"
   },
@@ -13,7 +13,7 @@
     "@nativescript/ios": "9.1.0-alpha.4",
     "@nativescript/tailwind": "^4.0.0",
     "@nativescript/types": "~9.0.0",
-    "@nativescript/vite": "^8.0.0-alpha.33",
+    "@nativescript/vite": "8.0.0-alpha.36",
     "@nativescript/webpack": "~5.0.35",
     "@types/node": "^22.0.0",
     "@vitejs/plugin-vue": "^6.0.7",
@@ -25,7 +25,7 @@
   },
   "overrides": {
     "@nativescript/android": "9.1.0-alpha.4",
-    "@nativescript/core": "9.1.0-alpha.9",
+     "@nativescript/core": "9.1.0-alpha.10",
     "@nativescript/ios": "9.1.0-alpha.4",
     "vite": "^8.0.0"
   },
